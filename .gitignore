@@ -23,4 +23,4 @@ dist-ssr
 *.sw?
 
 # secrets and editor folders (restored)
-.vscode/*
+config.bat

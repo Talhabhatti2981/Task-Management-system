@@ -25,5 +25,4 @@ dist-ssr
 *.sw?
 
 # secrets and editor folders (restored)
-.env
-.env.*
+config.bat
